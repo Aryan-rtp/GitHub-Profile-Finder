@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GitHub Profile Finder</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="flex items-center justify-center min-h-screen bg-gradient-to-br from-gray-900 to-gray-700 text-white font-sans">
+
+  <div class="w-full max-w-lg bg-gray-800 shadow-lg rounded-2xl p-8">
+    <h1 class="text-2xl font-bold text-center text-cyan-400 mb-6">🔍 GitHub Profile Finder</h1>
+
+    <form class="flex gap-3 mb-6">
+      <input 
+        type="text" 
+        placeholder="Enter GitHub Username..."
+        class="search-input flex-1 px-4 py-3 rounded-xl text-gray-900 focus:outline-none focus:ring-2 focus:ring-cyan-400"
+        required
+      >
+      <button 
+        type="submit" 
+        class="search-btn px-6 py-3 bg-cyan-500 rounded-xl font-semibold hover:bg-cyan-600 transition duration-200"
+      >
+        Search
+      </button>
+    </form>
+
+    <div class="details min-h-[120px] bg-gray-700 rounded-xl p-5 flex items-center justify-center text-gray-400">
+      Enter a username to see profile
+    </div>
+  </div>
+
+  <script src="Script.js"></script>
+</body>
+</html>
